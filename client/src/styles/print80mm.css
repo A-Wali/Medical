@@ -1,0 +1,32 @@
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 2mm 3mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #thermal-slip-80mm,
+  #thermal-slip-80mm * {
+    visibility: visible !important;
+  }
+
+  #thermal-slip-80mm {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 72mm;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    line-height: 1.35;
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  .slip-cut-feed {
+    height: 12mm;
+    page-break-after: always;
+  }
+}
